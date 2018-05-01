@@ -1,0 +1,1 @@
+This introduces students to the world of open source and free software and collaborative development, and encourages them to work on **real** software that is actually in use and not just some school assignment about developing a calculator.
